@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divina Diosa Spa Chacalacayo | Terapias holísticas y wellness</title>
+<meta name="description" content="Masajes, faciales y terapias holísticas en Chacalacayo. Atención personalizada, de martes a domingo. Reserva por WhatsApp.">
+<link rel="icon" href="img/logo.png">
+<script>document.documentElement.classList.add('js');</script>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:84px}
+body{font-family:'DM Sans',sans-serif;background:#FAF8F5;color:#262626}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',serif;letter-spacing:-0.02em}
+.btn{transition:background-color .2s,color .2s,transform .15s,border-color .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:scale(.97)}
+.card{background:#fff;border:1px solid #E5DFD5;border-radius:16px;box-shadow:0 8px 24px -8px rgba(31,36,33,.08);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px -8px rgba(31,36,33,.12)}
+.tab{transition:all .2s}
+.tab:hover{border-color:#8C5A3C}
+.tab.active{background:#8C5A3C;color:#fff;border-color:#8C5A3C}
+/* Animación de entrada: solo si hay JS, y siempre termina visible */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+/* Brillo suave detrás de la foto del hero, nunca sobre el texto */
+.glow{position:absolute;inset:-8% -6%;background:radial-gradient(closest-side,rgba(140,90,60,.14),transparent 70%);z-index:0;pointer-events:none}
+.logo-img{height:56px;width:auto;object-fit:contain;display:block}
+@media (min-width:768px){.logo-img{height:60px}}
+</style>
+</head>
+<body class="overflow-x-hidden">
+
+<div class="bg-[#2B2420] text-[#F3EFEA] text-xs sm:text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-2 flex justify-between items-center gap-3">
+    <span>Chacalacayo · Mar a Dom, 10:00 a 20:00</span>
+    <a href="#" class="wa-link underline underline-offset-2 hover:text-white">Escríbenos por WhatsApp</a>
+  </div>
+</div>
+
+<header class="sticky top-0 z-40 bg-[#FAF8F5]/95 backdrop-blur border-b border-[#E5DFD5]">
+  <div class="max-w-6xl mx-auto px-4 h-[76px] flex items-center justify-between">
+    <a href="#inicio" class="flex items-center shrink-0" aria-label="Divina Diosa, inicio">
+      <img src="img/logo.png" alt="Divina Diosa Terapias Holísticas &amp; Wellness Spa" class="logo-img">
+    </a>
+    <nav class="hidden md:flex items-center gap-7 text-sm">
+      <a href="#servicios" class="hover:text-[#8C5A3C]">Servicios</a>
+      <a href="#beneficios" class="hover:text-[#8C5A3C]">Beneficios</a>
+      <a href="#testimonios" class="hover:text-[#8C5A3C]">Testimonios</a>
+      <a href="#ubicacion" class="hover:text-[#8C5A3C]">Ubicación</a>
+      <a href="#servicios" class="btn border border-[#8C5A3C] text-[#8C5A3C] rounded-full px-4 py-2 hover:bg-[#8C5A3C] hover:text-white">Ver servicios</a>
+      <button type="button" class="open-modal btn bg-[#8C5A3C] text-white rounded-full px-5 py-2 hover:bg-[#744830]">Reservar cita</button>
+    </nav>
+    <button id="menuBtn" type="button" class="md:hidden p-2 -mr-2" aria-label="Abrir menú" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div id="mobileMenu" class="hidden md:hidden border-t border-[#E5DFD5] bg-[#FAF8F5] px-4 py-4 space-y-1 text-base">
+    <a href="#servicios" class="block py-2">Servicios</a>
+    <a href="#beneficios" class="block py-2">Beneficios</a>
+    <a href="#testimonios" class="block py-2">Testimonios</a>
+    <a href="#ubicacion" class="block py-2">Ubicación</a>
+    <button type="button" class="open-modal btn w-full bg-[#8C5A3C] text-white rounded-full py-3 mt-2">Reservar cita</button>
+  </div>
+</header>
+
+<section id="inicio" class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+  <div class="reveal">
+    <p class="text-sm uppercase tracking-widest text-[#8C5A3C] mb-4">Terapias holísticas &amp; wellness spa</p>
+    <h1 class="text-5xl md:text-6xl font-semibold leading-[1.05]">Un descanso de verdad, a pocos minutos de casa</h1>
+    <p class="mt-5 text-lg text-[#4a4540] max-w-lg">Masajes, faciales y terapias en cabina privada, con atención personalizada en Chacalacayo. Sales con el cuerpo más suelto y la piel cuidada.</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <button type="button" class="open-modal btn bg-[#8C5A3C] text-white rounded-full px-7 py-3.5 font-medium hover:bg-[#744830]">Reservar cita</button>
+      <a href="#" class="wa-link btn border border-[#8C5A3C] text-[#8C5A3C] rounded-full px-7 py-3.5 font-medium hover:bg-[#8C5A3C] hover:text-white">Escribir por WhatsApp</a>
+    </div>
+    <p class="mt-6 text-sm text-[#6b645c]">Atención previa cita · Cabinas privadas · 5.0 en Google (134 reseñas)</p>
+  </div>
+  <div class="relative reveal">
+    <div class="glow"></div>
+    <img src="img/terapeuta.png" alt="Terapeuta de Divina Diosa en la cabina" class="relative z-10 w-full max-h-[560px] object-cover object-top rounded-[20px] border border-[#E5DFD5]">
+  </div>
+</section>
+
+<section id="servicios" class="bg-[#F3EFEA] py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <div class="reveal">
+      <h2 class="text-4xl md:text-5xl font-semibold">Nuestros servicios</h2>
+      <p class="mt-3 text-[#4a4540] max-w-xl">Precios referenciales. Si no sabes cuál elegir, cuéntanos qué sientes y te recomendamos.</p>
+    </div>
+    <div class="mt-8 flex flex-wrap gap-2" id="tabs">
+      <button type="button" class="tab active border border-[#E5DFD5] bg-white rounded-full px-4 py-2 text-sm" data-cat="todos">Todos</button>
+      <button type="button" class="tab border border-[#E5DFD5] bg-white rounded-full px-4 py-2 text-sm" data-cat="faciales">Faciales</button>
+      <button type="button" class="tab border border-[#E5DFD5] bg-white rounded-full px-4 py-2 text-sm" data-cat="masajes">Masajes</button>
+      <button type="button" class="tab border border-[#E5DFD5] bg-white rounded-full px-4 py-2 text-sm" data-cat="terapias">Terapias</button>
+      <button type="button" class="tab border border-[#E5DFD5] bg-white rounded-full px-4 py-2 text-sm" data-cat="paquetes">Paquetes</button>
+    </div>
+    <div id="grid" class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<section id="beneficios" class="max-w-6xl mx-auto px-4 py-16 md:py-24">
+  <h2 class="reveal text-4xl md:text-5xl font-semibold max-w-xl">Por qué venir a Divina Diosa</h2>
+  <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <div class="card reveal p-6"><h3 class="text-2xl font-semibold">Cabinas privadas</h3><p class="mt-2 text-sm text-[#4a4540]">Un espacio tranquilo, con luz suave y sin ruido, para que realmente desconectes.</p></div>
+    <div class="card reveal p-6"><h3 class="text-2xl font-semibold">Atención personalizada</h3><p class="mt-2 text-sm text-[#4a4540]">Antes de empezar conversamos contigo y ajustamos la presión y el tratamiento a lo que necesitas.</p></div>
+    <div class="card reveal p-6"><h3 class="text-2xl font-semibold">Puntualidad</h3><p class="mt-2 text-sm text-[#4a4540]">Trabajamos con cita para que no esperes y tu sesión dure lo que reservaste.</p></div>
+    <div class="card reveal p-6"><h3 class="text-2xl font-semibold">Cerca de ti</h3><p class="mt-2 text-sm text-[#4a4540]">En Calle Los Robles, Chacalacayo. Sin viajar a Lima para cuidarte.</p></div>
+  </div>
+</section>
+
+<section id="testimonios" class="bg-[#EDE8E0] py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="reveal text-4xl md:text-5xl font-semibold">Lo que dicen quienes nos visitan</h2>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <figure class="card reveal p-6"><blockquote class="text-[#3b3732]">“Fui por una contractura en la espalda y salí mucho más ligera. Me explicaron todo con calma.”</blockquote><figcaption class="mt-4 text-sm"><b>Rosa M.</b> · Masaje descontracturante</figcaption></figure>
+      <figure class="card reveal p-6"><blockquote class="text-[#3b3732]">“El Hydrafacial me dejó la piel hidratada y suave. El lugar es muy limpio y tranquilo.”</blockquote><figcaption class="mt-4 text-sm"><b>Karen L.</b> · Hydrafacial Premium</figcaption></figure>
+      <figure class="card reveal p-6"><blockquote class="text-[#3b3732]">“Me regalaron una sesión y ahora vuelvo cada mes. Se nota que cuidan el detalle.”</blockquote><figcaption class="mt-4 text-sm"><b>Jorge P.</b> · Masaje relajante</figcaption></figure>
+    </div>
+    <p class="mt-6 text-xs text-[#5c554d]">Testimonios de muestra: reemplazar por reseñas reales de Google antes de publicar.</p>
+  </div>
+</section>
+
+<section id="ubicacion" class="max-w-6xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-10">
+  <div class="reveal">
+    <h2 class="text-4xl md:text-5xl font-semibold">Reserva tu cita</h2>
+    <p class="mt-3 text-[#4a4540]">Elige el servicio y el día. Te llevamos a WhatsApp con el mensaje listo.</p>
+    <div class="card mt-6 p-6 space-y-4">
+      <div><label for="fServicio" class="text-sm font-medium">Servicio</label><select id="fServicio" class="mt-1 w-full border border-[#E5DFD5] rounded-lg px-3 py-2.5 bg-white"></select></div>
+      <div class="grid grid-cols-2 gap-3">
+        <div><label for="fFecha" class="text-sm font-medium">Fecha</label><input id="fFecha" type="date" class="mt-1 w-full border border-[#E5DFD5] rounded-lg px-3 py-2.5 bg-white"></div>
+        <div><label for="fHora" class="text-sm font-medium">Hora aprox.</label><input id="fHora" type="time" min="10:00" max="19:00" class="mt-1 w-full border border-[#E5DFD5] rounded-lg px-3 py-2.5 bg-white"></div>
+      </div>
+      <div><label for="fNombre" class="text-sm font-medium">Tu nombre</label><input id="fNombre" type="text" placeholder="Nombre" class="mt-1 w-full border border-[#E5DFD5] rounded-lg px-3 py-2.5 bg-white"></div>
+      <button type="button" id="enviar" class="btn w-full bg-[#8C5A3C] text-white rounded-full py-3 font-medium hover:bg-[#744830]">Enviar por WhatsApp</button>
+      <p class="text-xs text-[#6b645c]">Atendemos de martes a domingo. Los lunes estamos cerrados.</p>
+    </div>
+  </div>
+  <div class="reveal">
+    <h3 class="text-3xl font-semibold">Dónde estamos</h3>
+    <p class="mt-3 text-[#4a4540]">Calle Los Robles 355, Chacalacayo 15472, Lima</p>
+    <p class="mt-1 text-[#4a4540]">Martes a domingo, 10:00 a 20:00 (lunes cerrado)</p>
+    <div class="mt-5 rounded-2xl overflow-hidden border border-[#E5DFD5]">
+      <iframe title="Mapa de Divina Diosa Spa" class="w-full h-72 block" loading="lazy" src="https://www.google.com/maps?q=Calle+Los+Robles+355,+Chacalacayo,+Lima&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-[#2B2420] text-[#E9E3DA]">
+  <div class="max-w-6xl mx-auto px-4 py-12 grid sm:grid-cols-3 gap-8 text-sm">
+    <div>
+      <span class="inline-block bg-[#FAF8F5] rounded-xl p-2"><img src="img/logo.png" alt="Divina Diosa Terapias Holísticas &amp; Wellness Spa" class="block h-16 w-auto object-contain"></span>
+      <p class="mt-3 text-[#cfc7bb]">Terapias holísticas &amp; wellness spa</p>
+    </div>
+    <div><p class="text-white font-medium">Horario</p><p class="mt-2">Martes a domingo<br>10:00 a 20:00<br>Lunes cerrado</p><p class="mt-3">Calle Los Robles 355, Chacalacayo</p></div>
+    <div><p class="text-white font-medium">Enlaces</p><ul class="mt-2 space-y-1"><li><a href="#servicios" class="hover:text-white">Servicios</a></li><li><a href="#testimonios" class="hover:text-white">Testimonios</a></li><li><a href="#ubicacion" class="hover:text-white">Reservar</a></li><li><a href="#" class="wa-link hover:text-white">WhatsApp</a></li></ul></div>
+  </div>
+  <p class="text-center text-xs text-[#b5ac9f] pb-6">© 2026 Divina Diosa Spa Chacalacayo</p>
+</footer>
+
+<a href="#" class="wa-link btn fixed bottom-5 right-5 z-50 bg-[#2E7D4F] hover:bg-[#256a42] text-white rounded-full w-14 h-14 flex items-center justify-center shadow-lg" aria-label="Escribir por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.5 3.5A11 11 0 0 0 3.2 17.3L2 22l4.8-1.2A11 11 0 1 0 20.5 3.5Z"/><path fill="#2E7D4F" d="M8.6 7.4c-.5.9-.1 2.800 1.900 4.900s4 2.600 5 2.100l1-1.400-2-1-1 .8c-.8-.3-1.900-1.400-2.200-2.200l.8-1-1-2-1.500.5Z"/></svg>
+</a>
+
+<div id="modal" class="hidden fixed inset-0 z-[60] bg-black/40 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="card p-6 w-full max-w-md relative">
+    <button type="button" id="cerrar" class="absolute top-3 right-4 text-2xl text-[#6b645c] hover:text-[#262626]" aria-label="Cerrar">&times;</button>
+    <h3 id="modalTitle" class="text-3xl font-semibold">Reservar cita</h3>
+    <p class="mt-2 text-sm text-[#4a4540]">Elige el servicio y te abrimos WhatsApp con el mensaje armado.</p>
+    <label for="mServicio" class="sr-only">Servicio</label>
+    <select id="mServicio" class="mt-4 w-full border border-[#E5DFD5] rounded-lg px-3 py-2.5 bg-white"></select>
+    <label for="mNombre" class="sr-only">Tu nombre</label>
+    <input id="mNombre" type="text" placeholder="Tu nombre" class="mt-3 w-full border border-[#E5DFD5] rounded-lg px-3 py-2.5 bg-white">
+    <button type="button" id="mEnviar" class="btn mt-4 w-full bg-[#8C5A3C] text-white rounded-full py-3 font-medium hover:bg-[#744830]">Continuar en WhatsApp</button>
+  </div>
+</div>
+
+<script>
+// Cambia este número (código de país + número, sin + ni espacios)
+const WA_NUMBER = "51999999999";
+
+const servicios = [
+  {n:"Limpieza facial profunda", c:"faciales", d:"Para piel con puntos negros o grasa en exceso. Deja el rostro limpio y fresco.", t:"60 min", p:"S/ 90"},
+  {n:"Masaje relajante", c:"masajes", d:"Movimientos suaves para bajar el estrés y dormir mejor.", t:"60 min", p:"S/ 100"},
+  {n:"Masaje relajante extendido", c:"masajes", d:"Más tiempo en espalda, piernas y cuello para un descanso completo.", t:"90 min", p:"S/ 140"},
+  {n:"Masaje descontracturante", c:"masajes", d:"Presión firme para aliviar contracturas de espalda, hombros y cuello.", t:"60 min", p:"S/ 120"},
+  {n:"Terapia de espalda y cuello", c:"terapias", d:"Pensada para quien pasa horas sentado o frente a la computadora.", t:"45 min", p:"S/ 85"},
+  {n:"Terapia holística", c:"terapias", d:"Sesión de relajación con aromas y música suave para soltar la tensión.", t:"75 min", p:"S/ 130"},
+  {n:"Paquete facial + masaje", c:"paquetes", d:"Hydrafacial o limpieza facial más masaje relajante en la misma visita.", t:"2 h", p:"S/ 260"},
+  {n:"Sesión para dos", c:"paquetes", d:"Dos masajes relajantes en cabina, para venir en pareja o con una amiga.", t:"60 min", p:"S/ 190"}
+];
+
+const featured = `
+<article class="card reveal overflow-hidden flex flex-col sm:col-span-2 lg:col-span-1 lg:row-span-2">
+  <img src="img/hydrafacial.png" alt="Hydrafacial Premium" class="w-full h-64 lg:h-auto lg:flex-1 lg:min-h-0 object-cover object-top">
+  <div class="p-6">
+    <p class="text-xs uppercase tracking-widest text-[#8C5A3C]">Destacado</p>
+    <h3 class="mt-1 text-2xl font-semibold">Hydrafacial Premium</h3>
+    <p class="mt-2 text-sm text-[#4a4540]">Limpieza profunda, exfoliación e hidratación en una sola sesión. Para piel opaca, con poros tapados o sin luz.</p>
+    <p class="mt-3 text-sm text-[#6b645c]">60 min · <span class="font-semibold text-[#262626]">S/ 180</span></p>
+    <button type="button" class="reservar btn mt-4 w-full bg-[#8C5A3C] text-white rounded-full py-2.5 text-sm hover:bg-[#744830]" data-s="Hydrafacial Premium">Reservar este servicio</button>
+  </div>
+</article>`;
+
+const grid = document.getElementById("grid");
+function render(cat){
+  let html = (cat==="todos" || cat==="faciales") ? featured : "";
+  servicios.filter(s => cat==="todos" || s.c===cat).forEach(s=>{
+    html += `
+    <article class="card reveal p-6 flex flex-col">
+      <h3 class="text-2xl font-semibold">${s.n}</h3>
+      <p class="mt-2 text-sm text-[#4a4540]">${s.d}</p>
+      <p class="mt-3 text-sm text-[#6b645c]">${s.t} · <span class="font-semibold text-[#262626]">${s.p}</span></p>
+      <button type="button" class="reservar btn mt-auto pt-0 w-full bg-[#8C5A3C] text-white rounded-full py-2.5 text-sm hover:bg-[#744830]" data-s="${s.n}" style="margin-top:auto">Reservar este servicio</button>
+    </article>`;
+  });
+  grid.innerHTML = html;
+  observe();
+}
+
+// Animación de entrada con respaldo: nada queda oculto
+let io = null;
+function observe(){
+  const els = document.querySelectorAll(".reveal:not(.in)");
+  if(!("IntersectionObserver" in window)){ els.forEach(e=>e.classList.add("in")); return; }
+  if(!io){ io = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } });
+  },{threshold:.08, rootMargin:"0px 0px -30px 0px"}); }
+  els.forEach(e=>io.observe(e));
+}
+setTimeout(()=>document.querySelectorAll(".reveal").forEach(e=>e.classList.add("in")), 2500);
+
+render("todos");
+
+document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{
+  document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active"); render(b.dataset.cat);
+}));
+
+const nombres = ["Hydrafacial Premium", ...servicios.map(s=>s.n)];
+["fServicio","mServicio"].forEach(id=>{
+  document.getElementById(id).innerHTML = nombres.map(n=>`<option>${n}</option>`).join("");
+});
+
+function wa(text){ return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(text)}`; }
+document.querySelectorAll(".wa-link").forEach(a=>{
+  a.href = wa("Hola, quisiera información sobre sus servicios en Divina Diosa Spa."); a.target="_blank"; a.rel="noopener";
+});
+
+const modal = document.getElementById("modal");
+function openModal(s){
+  if(s) document.getElementById("mServicio").value = s;
+  modal.classList.remove("hidden"); document.body.style.overflow = "hidden";
+  document.getElementById("mNombre").focus();
+}
+function closeModal(){ modal.classList.add("hidden"); document.body.style.overflow = ""; }
+modal.addEventListener("click",e=>{ if(e.target===modal) closeModal(); });
+document.getElementById("cerrar").addEventListener("click",closeModal);
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeModal(); });
+document.querySelectorAll(".open-modal").forEach(b=>b.addEventListener("click",()=>{
+  document.getElementById("mobileMenu").classList.add("hidden");
+  openModal();
+}));
+document.addEventListener("click",e=>{
+  const b = e.target.closest(".reservar"); if(b) openModal(b.dataset.s);
+});
+
+document.getElementById("mEnviar").addEventListener("click",()=>{
+  const s = document.getElementById("mServicio").value, n = document.getElementById("mNombre").value.trim();
+  window.open(wa(`Hola, soy ${n||"un cliente"} y quisiera reservar: ${s}. ¿Qué horarios tienen disponibles?`),"_blank");
+  closeModal();
+});
+document.getElementById("enviar").addEventListener("click",()=>{
+  const s = document.getElementById("fServicio").value, f = document.getElementById("fFecha").value,
+        h = document.getElementById("fHora").value, n = document.getElementById("fNombre").value.trim();
+  let msg = `Hola, soy ${n||"un cliente"} y quisiera reservar: ${s}.`;
+  if(f) msg += ` Fecha: ${f.split("-").reverse().join("/")}.`;
+  if(h) msg += ` Hora aproximada: ${h}.`;
+  window.open(wa(msg),"_blank");
+});
+
+const menuBtn = document.getElementById("menuBtn"), mobileMenu = document.getElementById("mobileMenu");
+menuBtn.addEventListener("click",()=>{
+  const open = mobileMenu.classList.toggle("hidden") === false;
+  menuBtn.setAttribute("aria-expanded", open);
+});
+mobileMenu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{
+  mobileMenu.classList.add("hidden"); menuBtn.setAttribute("aria-expanded","false");
+}));
+document.getElementById("fFecha").min = new Date().toISOString().split("T")[0];
+</script>
+</body>
+</html>
